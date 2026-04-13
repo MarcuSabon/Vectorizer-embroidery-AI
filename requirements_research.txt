@@ -1,0 +1,14 @@
+torch
+torchvision
+numpy
+scikit-image
+scipy
+matplotlib
+opencv-python
+svgwrite
+svgpathtools
+cssutils
+numba
+visdom
+lpips
+kornia

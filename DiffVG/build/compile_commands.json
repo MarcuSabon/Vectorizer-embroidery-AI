@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build",
+  "command": "/usr/bin/g++-12 -DCOMPILE_WITH_CUDA -Ddiffvg_EXPORTS -I/home/mpsabon/miniconda3/envs/broderie_v38/include/python3.8 -I/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/pybind11/include -std=gnu++11 -fPIC -Wall -g -O3 -fvisibility=hidden -Wno-unknown-pragmas -o CMakeFiles/diffvg.dir/atomic.cpp.o -c /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/atomic.cpp",
+  "file": "/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/atomic.cpp",
+  "output": "CMakeFiles/diffvg.dir/atomic.cpp.o"
+},
+{
+  "directory": "/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build",
+  "command": "/usr/bin/g++-12 -DCOMPILE_WITH_CUDA -Ddiffvg_EXPORTS -I/home/mpsabon/miniconda3/envs/broderie_v38/include/python3.8 -I/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/pybind11/include -std=gnu++11 -fPIC -Wall -g -O3 -fvisibility=hidden -Wno-unknown-pragmas -o CMakeFiles/diffvg.dir/color.cpp.o -c /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/color.cpp",
+  "file": "/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/color.cpp",
+  "output": "CMakeFiles/diffvg.dir/color.cpp.o"
+},
+{
+  "directory": "/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build",
+  "command": "/usr/bin/g++-12 -DCOMPILE_WITH_CUDA -Ddiffvg_EXPORTS -I/home/mpsabon/miniconda3/envs/broderie_v38/include/python3.8 -I/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/pybind11/include -std=gnu++11 -fPIC -Wall -g -O3 -fvisibility=hidden -Wno-unknown-pragmas -o CMakeFiles/diffvg.dir/parallel.cpp.o -c /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/parallel.cpp",
+  "file": "/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/parallel.cpp",
+  "output": "CMakeFiles/diffvg.dir/parallel.cpp.o"
+},
+{
+  "directory": "/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build",
+  "command": "/usr/bin/g++-12 -DCOMPILE_WITH_CUDA -Ddiffvg_EXPORTS -I/home/mpsabon/miniconda3/envs/broderie_v38/include/python3.8 -I/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/pybind11/include -std=gnu++11 -fPIC -Wall -g -O3 -fvisibility=hidden -Wno-unknown-pragmas -o CMakeFiles/diffvg.dir/shape.cpp.o -c /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/shape.cpp",
+  "file": "/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/shape.cpp",
+  "output": "CMakeFiles/diffvg.dir/shape.cpp.o"
+}
+]

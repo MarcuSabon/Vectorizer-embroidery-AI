@@ -23,7 +23,7 @@ import copy
 import random
 from shape_area import shapes_area
 from optimize_points import optimize_points
-from scipy.ndimage import binary_fill_holes
+from scipy.ndimage import binary_fill_holes 
 from skimage import io, segmentation, color
 from sklearn.cluster import DBSCAN
 import os

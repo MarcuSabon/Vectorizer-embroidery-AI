@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/cmake_install.cmake",
+		"/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/pybind11/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
