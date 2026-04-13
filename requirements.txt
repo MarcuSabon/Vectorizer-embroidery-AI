@@ -15,19 +15,19 @@ brotlipy==0.7.0
 cachetools==5.3.0
 cairocffi==1.7.1
 CairoSVG==2.7.1
-certifi @ file:///croot/certifi_1720453481653/work/certifi
-cffi @ file:///croot/cffi_1714483155441/work
-chardet @ file:///tmp/build/80754af9/chardet_1607706746162/work
+certifi 
+cffi 
+chardet 
 charset-normalizer==3.1.0
-click @ file:///croot/click_1698129812380/work
-cloudpickle @ file:///croot/cloudpickle_1721657346512/work
+click 
+cloudpickle 
 cmake==3.26.0
 coloredlogs==15.0.1
 comm==0.1.2
 conda==4.14.0
-conda-package-handling @ file:///tmp/build/80754af9/conda-package-handling_1618262148928/work
+conda-package-handling 
 contourpy==1.0.7
-cryptography @ file:///croot/cryptography_1714660666131/work
+cryptography 
 cssselect2==0.7.0
 cssutils==2.11.1
 cycler==0.11.0
