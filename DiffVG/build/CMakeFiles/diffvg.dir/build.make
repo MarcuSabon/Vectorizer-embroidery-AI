@@ -69,113 +69,101 @@ include CMakeFiles/diffvg.dir/progress.make
 # Include the compile flags for this target's objects.
 include CMakeFiles/diffvg.dir/flags.make
 
+CMakeFiles/diffvg.dir/diffvg_generated_diffvg.cpp.o: /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/diffvg.cpp
+CMakeFiles/diffvg.dir/diffvg_generated_diffvg.cpp.o: CMakeFiles/diffvg.dir/diffvg_generated_diffvg.cpp.o.depend
+CMakeFiles/diffvg.dir/diffvg_generated_diffvg.cpp.o: CMakeFiles/diffvg.dir/diffvg_generated_diffvg.cpp.o.cmake
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building NVCC (Device) object CMakeFiles/diffvg.dir/diffvg_generated_diffvg.cpp.o"
+	cd /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles/diffvg.dir && /home/mpsabon/miniconda3/envs/broderie_v38/bin/cmake -E make_directory /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles/diffvg.dir//.
+	cd /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles/diffvg.dir && /home/mpsabon/miniconda3/envs/broderie_v38/bin/cmake -D verbose:BOOL=$(VERBOSE) -D build_configuration:STRING= -D generated_file:STRING=/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles/diffvg.dir//./diffvg_generated_diffvg.cpp.o -D generated_cubin_file:STRING=/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles/diffvg.dir//./diffvg_generated_diffvg.cpp.o.cubin.txt -P /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles/diffvg.dir//diffvg_generated_diffvg.cpp.o.cmake
+
+CMakeFiles/diffvg.dir/diffvg_generated_scene.cpp.o: /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/scene.cpp
+CMakeFiles/diffvg.dir/diffvg_generated_scene.cpp.o: CMakeFiles/diffvg.dir/diffvg_generated_scene.cpp.o.depend
+CMakeFiles/diffvg.dir/diffvg_generated_scene.cpp.o: CMakeFiles/diffvg.dir/diffvg_generated_scene.cpp.o.cmake
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building NVCC (Device) object CMakeFiles/diffvg.dir/diffvg_generated_scene.cpp.o"
+	cd /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles/diffvg.dir && /home/mpsabon/miniconda3/envs/broderie_v38/bin/cmake -E make_directory /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles/diffvg.dir//.
+	cd /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles/diffvg.dir && /home/mpsabon/miniconda3/envs/broderie_v38/bin/cmake -D verbose:BOOL=$(VERBOSE) -D build_configuration:STRING= -D generated_file:STRING=/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles/diffvg.dir//./diffvg_generated_scene.cpp.o -D generated_cubin_file:STRING=/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles/diffvg.dir//./diffvg_generated_scene.cpp.o.cubin.txt -P /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles/diffvg.dir//diffvg_generated_scene.cpp.o.cmake
+
 CMakeFiles/diffvg.dir/codegen:
 .PHONY : CMakeFiles/diffvg.dir/codegen
 
 CMakeFiles/diffvg.dir/atomic.cpp.o: CMakeFiles/diffvg.dir/flags.make
 CMakeFiles/diffvg.dir/atomic.cpp.o: /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/atomic.cpp
 CMakeFiles/diffvg.dir/atomic.cpp.o: CMakeFiles/diffvg.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/diffvg.dir/atomic.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/diffvg.dir/atomic.cpp.o -MF CMakeFiles/diffvg.dir/atomic.cpp.o.d -o CMakeFiles/diffvg.dir/atomic.cpp.o -c /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/atomic.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/diffvg.dir/atomic.cpp.o"
+	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/diffvg.dir/atomic.cpp.o -MF CMakeFiles/diffvg.dir/atomic.cpp.o.d -o CMakeFiles/diffvg.dir/atomic.cpp.o -c /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/atomic.cpp
 
 CMakeFiles/diffvg.dir/atomic.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/diffvg.dir/atomic.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/atomic.cpp > CMakeFiles/diffvg.dir/atomic.cpp.i
+	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/atomic.cpp > CMakeFiles/diffvg.dir/atomic.cpp.i
 
 CMakeFiles/diffvg.dir/atomic.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/diffvg.dir/atomic.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/atomic.cpp -o CMakeFiles/diffvg.dir/atomic.cpp.s
+	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/atomic.cpp -o CMakeFiles/diffvg.dir/atomic.cpp.s
 
 CMakeFiles/diffvg.dir/color.cpp.o: CMakeFiles/diffvg.dir/flags.make
 CMakeFiles/diffvg.dir/color.cpp.o: /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/color.cpp
 CMakeFiles/diffvg.dir/color.cpp.o: CMakeFiles/diffvg.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/diffvg.dir/color.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/diffvg.dir/color.cpp.o -MF CMakeFiles/diffvg.dir/color.cpp.o.d -o CMakeFiles/diffvg.dir/color.cpp.o -c /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/color.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/diffvg.dir/color.cpp.o"
+	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/diffvg.dir/color.cpp.o -MF CMakeFiles/diffvg.dir/color.cpp.o.d -o CMakeFiles/diffvg.dir/color.cpp.o -c /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/color.cpp
 
 CMakeFiles/diffvg.dir/color.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/diffvg.dir/color.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/color.cpp > CMakeFiles/diffvg.dir/color.cpp.i
+	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/color.cpp > CMakeFiles/diffvg.dir/color.cpp.i
 
 CMakeFiles/diffvg.dir/color.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/diffvg.dir/color.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/color.cpp -o CMakeFiles/diffvg.dir/color.cpp.s
-
-CMakeFiles/diffvg.dir/diffvg.cpp.o: CMakeFiles/diffvg.dir/flags.make
-CMakeFiles/diffvg.dir/diffvg.cpp.o: /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/diffvg.cpp
-CMakeFiles/diffvg.dir/diffvg.cpp.o: CMakeFiles/diffvg.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/diffvg.dir/diffvg.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/diffvg.dir/diffvg.cpp.o -MF CMakeFiles/diffvg.dir/diffvg.cpp.o.d -o CMakeFiles/diffvg.dir/diffvg.cpp.o -c /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/diffvg.cpp
-
-CMakeFiles/diffvg.dir/diffvg.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/diffvg.dir/diffvg.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/diffvg.cpp > CMakeFiles/diffvg.dir/diffvg.cpp.i
-
-CMakeFiles/diffvg.dir/diffvg.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/diffvg.dir/diffvg.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/diffvg.cpp -o CMakeFiles/diffvg.dir/diffvg.cpp.s
+	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/color.cpp -o CMakeFiles/diffvg.dir/color.cpp.s
 
 CMakeFiles/diffvg.dir/parallel.cpp.o: CMakeFiles/diffvg.dir/flags.make
 CMakeFiles/diffvg.dir/parallel.cpp.o: /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/parallel.cpp
 CMakeFiles/diffvg.dir/parallel.cpp.o: CMakeFiles/diffvg.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/diffvg.dir/parallel.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/diffvg.dir/parallel.cpp.o -MF CMakeFiles/diffvg.dir/parallel.cpp.o.d -o CMakeFiles/diffvg.dir/parallel.cpp.o -c /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/parallel.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/diffvg.dir/parallel.cpp.o"
+	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/diffvg.dir/parallel.cpp.o -MF CMakeFiles/diffvg.dir/parallel.cpp.o.d -o CMakeFiles/diffvg.dir/parallel.cpp.o -c /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/parallel.cpp
 
 CMakeFiles/diffvg.dir/parallel.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/diffvg.dir/parallel.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/parallel.cpp > CMakeFiles/diffvg.dir/parallel.cpp.i
+	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/parallel.cpp > CMakeFiles/diffvg.dir/parallel.cpp.i
 
 CMakeFiles/diffvg.dir/parallel.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/diffvg.dir/parallel.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/parallel.cpp -o CMakeFiles/diffvg.dir/parallel.cpp.s
-
-CMakeFiles/diffvg.dir/scene.cpp.o: CMakeFiles/diffvg.dir/flags.make
-CMakeFiles/diffvg.dir/scene.cpp.o: /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/scene.cpp
-CMakeFiles/diffvg.dir/scene.cpp.o: CMakeFiles/diffvg.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/diffvg.dir/scene.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/diffvg.dir/scene.cpp.o -MF CMakeFiles/diffvg.dir/scene.cpp.o.d -o CMakeFiles/diffvg.dir/scene.cpp.o -c /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/scene.cpp
-
-CMakeFiles/diffvg.dir/scene.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/diffvg.dir/scene.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/scene.cpp > CMakeFiles/diffvg.dir/scene.cpp.i
-
-CMakeFiles/diffvg.dir/scene.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/diffvg.dir/scene.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/scene.cpp -o CMakeFiles/diffvg.dir/scene.cpp.s
+	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/parallel.cpp -o CMakeFiles/diffvg.dir/parallel.cpp.s
 
 CMakeFiles/diffvg.dir/shape.cpp.o: CMakeFiles/diffvg.dir/flags.make
 CMakeFiles/diffvg.dir/shape.cpp.o: /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/shape.cpp
 CMakeFiles/diffvg.dir/shape.cpp.o: CMakeFiles/diffvg.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/diffvg.dir/shape.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/diffvg.dir/shape.cpp.o -MF CMakeFiles/diffvg.dir/shape.cpp.o.d -o CMakeFiles/diffvg.dir/shape.cpp.o -c /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/shape.cpp
+	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/diffvg.dir/shape.cpp.o -MF CMakeFiles/diffvg.dir/shape.cpp.o.d -o CMakeFiles/diffvg.dir/shape.cpp.o -c /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/shape.cpp
 
 CMakeFiles/diffvg.dir/shape.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/diffvg.dir/shape.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/shape.cpp > CMakeFiles/diffvg.dir/shape.cpp.i
+	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/shape.cpp > CMakeFiles/diffvg.dir/shape.cpp.i
 
 CMakeFiles/diffvg.dir/shape.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/diffvg.dir/shape.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/shape.cpp -o CMakeFiles/diffvg.dir/shape.cpp.s
+	/usr/bin/g++-12 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/shape.cpp -o CMakeFiles/diffvg.dir/shape.cpp.s
 
 # Object files for target diffvg
 diffvg_OBJECTS = \
 "CMakeFiles/diffvg.dir/atomic.cpp.o" \
 "CMakeFiles/diffvg.dir/color.cpp.o" \
-"CMakeFiles/diffvg.dir/diffvg.cpp.o" \
 "CMakeFiles/diffvg.dir/parallel.cpp.o" \
-"CMakeFiles/diffvg.dir/scene.cpp.o" \
 "CMakeFiles/diffvg.dir/shape.cpp.o"
 
 # External object files for target diffvg
-diffvg_EXTERNAL_OBJECTS =
+diffvg_EXTERNAL_OBJECTS = \
+"/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles/diffvg.dir/diffvg_generated_diffvg.cpp.o" \
+"/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles/diffvg.dir/diffvg_generated_scene.cpp.o"
 
 diffvg.so: CMakeFiles/diffvg.dir/atomic.cpp.o
 diffvg.so: CMakeFiles/diffvg.dir/color.cpp.o
-diffvg.so: CMakeFiles/diffvg.dir/diffvg.cpp.o
 diffvg.so: CMakeFiles/diffvg.dir/parallel.cpp.o
-diffvg.so: CMakeFiles/diffvg.dir/scene.cpp.o
 diffvg.so: CMakeFiles/diffvg.dir/shape.cpp.o
+diffvg.so: CMakeFiles/diffvg.dir/diffvg_generated_diffvg.cpp.o
+diffvg.so: CMakeFiles/diffvg.dir/diffvg_generated_scene.cpp.o
 diffvg.so: CMakeFiles/diffvg.dir/build.make
 diffvg.so: CMakeFiles/diffvg.dir/compiler_depend.ts
+diffvg.so: /usr/lib/x86_64-linux-gnu/libcudart_static.a
+diffvg.so: /usr/lib/x86_64-linux-gnu/librt.a
 diffvg.so: CMakeFiles/diffvg.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Linking CXX shared module diffvg.so"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/diffvg.dir/link.txt --verbose=$(VERBOSE)
@@ -188,7 +176,8 @@ CMakeFiles/diffvg.dir/clean:
 	$(CMAKE_COMMAND) -P CMakeFiles/diffvg.dir/cmake_clean.cmake
 .PHONY : CMakeFiles/diffvg.dir/clean
 
-CMakeFiles/diffvg.dir/depend:
+CMakeFiles/diffvg.dir/depend: CMakeFiles/diffvg.dir/diffvg_generated_diffvg.cpp.o
+CMakeFiles/diffvg.dir/depend: CMakeFiles/diffvg.dir/diffvg_generated_scene.cpp.o
 	cd /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build /home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/CMakeFiles/diffvg.dir/DependInfo.cmake "--color=$(COLOR)" diffvg
 .PHONY : CMakeFiles/diffvg.dir/depend
 

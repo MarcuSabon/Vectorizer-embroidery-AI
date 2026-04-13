@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+237190dab9417ba43e5878e716e5693d CMakeFiles/diffvg.dir/diffvg_generated_diffvg.cpp.o
+1902e811412aa09cdcc5c1747747f43a CMakeFiles/diffvg.dir/diffvg_generated_scene.cpp.o

@@ -177,30 +177,6 @@ color.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/diffvg.dir/build.make CMakeFiles/diffvg.dir/color.cpp.s
 .PHONY : color.cpp.s
 
-diffvg.o: diffvg.cpp.o
-.PHONY : diffvg.o
-
-# target to build an object file
-diffvg.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/diffvg.dir/build.make CMakeFiles/diffvg.dir/diffvg.cpp.o
-.PHONY : diffvg.cpp.o
-
-diffvg.i: diffvg.cpp.i
-.PHONY : diffvg.i
-
-# target to preprocess a source file
-diffvg.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/diffvg.dir/build.make CMakeFiles/diffvg.dir/diffvg.cpp.i
-.PHONY : diffvg.cpp.i
-
-diffvg.s: diffvg.cpp.s
-.PHONY : diffvg.s
-
-# target to generate assembly for a file
-diffvg.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/diffvg.dir/build.make CMakeFiles/diffvg.dir/diffvg.cpp.s
-.PHONY : diffvg.cpp.s
-
 parallel.o: parallel.cpp.o
 .PHONY : parallel.o
 
@@ -224,30 +200,6 @@ parallel.s: parallel.cpp.s
 parallel.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/diffvg.dir/build.make CMakeFiles/diffvg.dir/parallel.cpp.s
 .PHONY : parallel.cpp.s
-
-scene.o: scene.cpp.o
-.PHONY : scene.o
-
-# target to build an object file
-scene.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/diffvg.dir/build.make CMakeFiles/diffvg.dir/scene.cpp.o
-.PHONY : scene.cpp.o
-
-scene.i: scene.cpp.i
-.PHONY : scene.i
-
-# target to preprocess a source file
-scene.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/diffvg.dir/build.make CMakeFiles/diffvg.dir/scene.cpp.i
-.PHONY : scene.cpp.i
-
-scene.s: scene.cpp.s
-.PHONY : scene.s
-
-# target to generate assembly for a file
-scene.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/diffvg.dir/build.make CMakeFiles/diffvg.dir/scene.cpp.s
-.PHONY : scene.cpp.s
 
 shape.o: shape.cpp.o
 .PHONY : shape.o
@@ -288,15 +240,9 @@ help:
 	@echo "... color.o"
 	@echo "... color.i"
 	@echo "... color.s"
-	@echo "... diffvg.o"
-	@echo "... diffvg.i"
-	@echo "... diffvg.s"
 	@echo "... parallel.o"
 	@echo "... parallel.i"
 	@echo "... parallel.s"
-	@echo "... scene.o"
-	@echo "... scene.i"
-	@echo "... scene.s"
 	@echo "... shape.o"
 	@echo "... shape.i"
 	@echo "... shape.s"

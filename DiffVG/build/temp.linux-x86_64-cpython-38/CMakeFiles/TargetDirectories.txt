@@ -1,5 +1,0 @@
-/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/temp.linux-x86_64-cpython-38/CMakeFiles/diffvg.dir
-/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/temp.linux-x86_64-cpython-38/CMakeFiles/edit_cache.dir
-/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/temp.linux-x86_64-cpython-38/CMakeFiles/rebuild_cache.dir
-/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/temp.linux-x86_64-cpython-38/pybind11/CMakeFiles/edit_cache.dir
-/home/mpsabon/Codeur_fou/Code/PROJET-INF4/test-vectorisateur-3/AdaVec/DiffVG/build/temp.linux-x86_64-cpython-38/pybind11/CMakeFiles/rebuild_cache.dir
